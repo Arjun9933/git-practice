@@ -1,1 +1,2 @@
 Hello Git Bash!
+learning git is actually fun
